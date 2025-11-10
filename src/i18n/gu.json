@@ -1,0 +1,25 @@
+{
+  "app_title": "ઓનલાઇન આરટીઓ પરીક્ષા એપ્લિકેશન",
+  "select_city": "તમારું શહેર પસંદ કરો",
+  "select_language": "ભાષા પસંદ કરો",
+  "submit": "સબમિટ કરો",
+  "login": "લૉગિન",
+  "signup": "સાઇન અપ",
+  "dashboard": "ડેશબોર્ડ",
+  "logout": "લૉગઆઉટ",
+  "driving_schools": "ડ્રાઇવિંગ શાળાઓ",
+  "learn_questions": "શીખવાના પ્રશ્નો",
+  "symbols": "રસ્તા ના ચિહ્નો",
+  "practice_exam": "અભ્યાસ પરીક્ષા",
+  "timer_exam": "સમય બાઉન્ડ પરીક્ષા",
+  "your_score": "તમારું સ્કોર",
+  "traffic_symbols": "માર્ગ ચિહ્નો",
+  "ExamForm":"પરીક્ષા ફોર્મ",
+  "TrialRules":"ટ્રાયલ નિયમો",
+  "you_are_pass": "તમે પાસ થયા છો ✅",
+  "you_are_fail": "તમે નિષ્ફળ ગયા છો ❎",
+  "better_luck": "પછી પ્રયત્ન કરો",
+  "you_are_genius": "તમે હોશિયાર છો",
+  "you_are_close": "તમે નજીક છો"
+}
+

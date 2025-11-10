@@ -1,0 +1,1240 @@
+/* 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+
+.navbar {
+  background-color: #004d99;
+  padding: 1rem 2rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 90px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.75rem;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+
+
+.container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+form {
+  background: rgb(255, 255, 255);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 2px solid black;
+  max-width: 600px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.1);
+}
+
+form input,
+form select,
+form button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+form input,
+form select {
+  border: 1px solid #ccc;
+}
+
+form input:focus,
+form select:focus {
+  border: 2px solid #007bff;
+  outline: none;
+}
+
+form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+
+.dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+  flex: 1 1 280px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.dashboard-table th, .dashboard-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.performance-tag {
+  padding: 5px 10px;
+  color: white;
+  border-radius: 4px;
+}
+
+.performance-tag.good {
+  background-color: green;
+}
+
+.performance-tag.bad {
+  background-color: crimson;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-danger {
+  background-color: crimson;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: darkred;
+}
+
+.language-btn {
+  margin: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  background-color: #008080;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.language-btn:hover {
+  background-color: #006666;
+}
+
+.alert {
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem auto;
+  width: 90%;
+  max-width: 500px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.loader {
+  border: 5px solid #eee;
+  border-top: 5px solid #007bff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  background-color: #eee;
+  color: #333;
+  font-size: 0.8rem;
+  margin: 0.2rem;
+}
+
+
+
+.school-list {
+  list-style: none;
+  padding: 0;
+}
+
+.school-card {
+  margin-bottom: 20px;
+  padding: 1rem;
+}
+
+.school-details {
+  margin-top: 2rem;
+}
+
+.question-box {
+  max-width: 700px;
+  margin: auto;
+  margin-top: 60px;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.options-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1rem;
+}
+
+.option {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.option input {
+  margin-right: 10px;
+}
+
+.option.correct {
+  color: blue;
+  font-weight: bold;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .container, form {
+    padding: 1rem;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+}
+
+
+
+.exam-form-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: Verdana, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.form-title {
+  text-align: center;
+  font-size: 24px;
+  color: #007bff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.exam-form input,
+.exam-form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: Verdana, sans-serif;
+}
+
+.exam-form fieldset {
+  margin-top: 20px;
+  border: 1px solid #007bff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.exam-form legend {
+  color: #007bff;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.flex-three {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.flex-three > div,
+.flex-three > input {
+  flex: 1;
+  min-width: 150px;
+}
+
+.qr-code {
+  width: 150px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+}
+
+.submit-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
+
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+} */
+
+
+
+/* -------------------------------
+   🌐 GLOBAL RESET
+--------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* -------------------------------
+   🔝 NAVBAR
+--------------------------------- */
+.navbar {
+  background-color: #004d99;
+  padding: 1rem 2rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 90px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.75rem;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* -------------------------------
+   📦 CONTAINER
+--------------------------------- */
+.container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* -------------------------------
+   📄 FORMS
+--------------------------------- */
+form {
+  background: rgb(255, 255, 255);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 2px solid black;
+  max-width: 600px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.1);
+}
+
+form input,
+form select,
+form button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+form input,
+form select {
+  border: 1px solid #ccc;
+}
+
+form input:focus,
+form select:focus {
+  border: 2px solid #007bff;
+  outline: none;
+}
+
+form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+/* -------------------------------
+   📊 DASHBOARD + CARDS
+--------------------------------- */
+.dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+  flex: 1 1 280px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.performance-tag {
+  padding: 5px 10px;
+  color: white;
+  border-radius: 4px;
+}
+
+.performance-tag.good {
+  background-color: green;
+}
+
+.performance-tag.bad {
+  background-color: crimson;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-danger {
+  background-color: crimson;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: darkred;
+}
+
+/* -------------------------------
+   🈯 LANGUAGE BUTTONS
+--------------------------------- */
+.language-btn {
+  margin: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  background-color: #008080;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.language-btn:hover {
+  background-color: #006666;
+}
+
+/* -------------------------------
+   ✅ ALERT / TOAST
+--------------------------------- */
+.alert {
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem auto;
+  width: 90%;
+  max-width: 500px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* -------------------------------
+   🔄 LOADER
+--------------------------------- */
+.loader {
+  border: 5px solid #eee;
+  border-top: 5px solid #007bff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* -------------------------------
+   📎 BADGES (LANG, CITY, ETC)
+--------------------------------- */
+.badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  background-color: #eee;
+  color: #333;
+  font-size: 0.8rem;
+  margin: 0.2rem;
+}
+
+/* -------------------------------
+   SCHOOL LIST
+--------------------------------- */
+.school-list {
+  list-style: none;
+  padding: 0;
+}
+
+.school-card {
+  margin-bottom: 20px;
+  padding: 1rem;
+}
+
+.school-details {
+  margin-top: 2rem;
+}
+
+/* -------------------------------
+   QUESTION BOX
+--------------------------------- */
+.question-box {
+  max-width: 700px;
+  margin: auto;
+  margin-top: 60px;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.options-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1rem;
+}
+
+.option {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.option input {
+  margin-right: 10px;
+}
+
+.option.correct {
+  color: blue;
+  font-weight: bold;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* -------------------------------
+   EXAM FORM
+--------------------------------- */
+.exam-form-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: Verdana, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.form-title {
+  text-align: center;
+  font-size: 24px;
+  color: #007bff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.exam-form input,
+.exam-form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: Verdana, sans-serif;
+}
+
+.exam-form fieldset {
+  margin-top: 20px;
+  border: 1px solid #007bff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.exam-form legend {
+  color: #007bff;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.flex-three {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.flex-three > div,
+.flex-three > input {
+  flex: 1;
+  min-width: 150px;
+}
+
+.qr-code {
+  width: 150px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+}
+
+.submit-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
+
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* -------------------------------
+   CitySelector Component Styles
+--------------------------------- */
+/* .city-selector-container {
+} */
+
+.city-selector-title {
+  color: red;
+  margin-bottom: 30px;
+}
+
+/* -------------------------------
+   Dashboard Component Styles
+--------------------------------- */
+.dashboard-container {
+  margin-top: 60px;
+}
+
+.dashboard-title {
+  color: blue;
+  margin-bottom: 20px;
+  font-family: Verdana, sans-serif;
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.dashboard-no-records {
+  color: red;
+}
+
+.dashboard-card {
+  margin-top: 60px;
+}
+
+/* -------------------------------
+   DrivingSchools Component Styles
+--------------------------------- */
+.driving-schools-container {
+  margin-top: 60px;
+}
+
+.driving-schools-title {
+  color: blue;
+}
+
+.driving-schools-no-schools {
+  color: red;
+}
+
+.driving-schools-list {
+  margin-top: 20px;
+}
+
+.school-card {
+  background-color: lightgrey;
+}
+
+.school-details {
+  background-color: lightcyan;
+}
+
+/* -------------------------------
+   LearnQuestions Component Styles
+--------------------------------- */
+/* .learn-questions-container {
+} */
+
+.learn-questions-title {
+  color: red;
+  margin-bottom: 20px;
+}
+
+.learn-questions-question {
+  color: blue;
+}
+
+/* -------------------------------
+   Login Component Styles
+--------------------------------- */
+.login-container {
+  max-width: 400px;
+  margin: 40px auto;
+}
+
+.login-error {
+  color: red;
+}
+
+/* -------------------------------
+   PracticeExam Component Styles
+--------------------------------- */
+.practice-exam-container {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+  margin-top: 60px;
+}
+
+.practice-exam-title {
+  color: red;
+}
+
+.practice-exam-question {
+  margin-top: 20px;
+  color: blue;
+}
+
+.practice-exam-options {
+  list-style: none;
+  padding-left: 0;
+}
+
+.practice-exam-btn-group {
+  margin-top: 20px;
+}
+
+.practice-exam-prev-btn {
+  height: 30px;
+  width: 80px;
+  font-family: Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: red;
+}
+
+.practice-exam-next-btn {
+  height: 30px;
+  width: 80px;
+  margin-left: 30px;
+  font-family: Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: blue;
+}
+
+.practice-exam-results {
+  margin-top: 30px;
+}
+
+.practice-exam-correct-btn {
+  background: green;
+  color: white;
+  height: 30px;
+  width: 80px;
+  font-family: Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.practice-exam-wrong-btn {
+  background: red;
+  color: white;
+  margin-left: 30px;
+  height: 30px;
+  width: 80px;
+  font-family: Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.practice-exam-message {
+  margin-top: 20px;
+  font-size: 20px;
+  color: blue;
+}
+
+/* -------------------------------
+   Signup Component Styles
+--------------------------------- */
+.signup-page {
+  max-width: 400px;
+  margin: 40px auto;
+}
+
+.signup-error {
+  color: red;
+}
+
+/* -------------------------------
+   SymbolBook Component Styles
+--------------------------------- */
+.symbol-book {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.symbol-book-title {
+  text-align: center;
+  color: red;
+  margin-bottom: 20px;
+}
+
+.symbol-book-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  height: 400px;
+  width: 700px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.symbol-book-img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.symbol-book-subtitle {
+  margin-top: 10px;
+  color: blue;
+  margin-bottom: 10px;
+}
+
+.symbol-book-description {
+  font-size: 26px;
+  color: black;
+}
+
+.symbol-book-btn-group {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.symbol-book-loading {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.symbol-book-prev-btn {
+  margin-right: 10px;
+}
+
+/* -------------------------------
+   TimerExam Component Styles
+--------------------------------- */
+.timer-exam-container {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+  margin-top: 60px;
+}
+
+.timer-exam-title {
+  color: red;
+}
+
+.timer-exam-question {
+  color: blue;
+  margin-top: 20px;
+}
+
+.timer-exam-options {
+  list-style: none;
+  padding-left: 0;
+}
+
+.timer-exam-time-left {
+  margin-top: 15px;
+  color: crimson;
+}
+
+.timer-exam-result-container {
+  padding: 30px;
+  text-align: center;
+  height: 200px;
+  width: 500px;
+  margin-left: 700px;
+}
+
+/* .timer-exam-result-status {
+} */
+
+.timer-exam-pass {
+  color: green;
+}
+
+.timer-exam-fail {
+  color: red;
+}
+
+.timer-exam-dashboard-message {
+  margin-top: 10px;
+  color: blue;
+}
+
+/* -------------------------------
+   TrialRules Component Styles
+--------------------------------- */
+.trial-rules-container {
+  margin-left: 30px;
+  margin-right: 20px;
+  border: 2px solid black;
+  margin-top: 10px;
+}
+
+.trial-rules-flex {
+  display: flex;
+  width: 100%;
+  padding: 20px;
+}
+
+.trial-rules-car-section,
+.trial-rules-bike-section {
+  width: 50%;
+  padding: 10px;
+}
+
+.trial-rules-car-title,
+.trial-rules-bike-title {
+  color: blue;
+  text-align: center;
+}
+
+.trial-rules-car-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.trial-rules-bike-img {
+  width: 80%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.trial-rules-rules-title {
+  color: black;
+}
+
+.trial-rules-car-rules,
+.trial-rules-bike-rules {
+  color: red;
+  font-weight: bold;
+}
+
+/* -------------------------------
+   📱 RESPONSIVE
+--------------------------------- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .container,
+  form {
+    padding: 1rem;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+
+  .city-selector-title {
+    font-size: 24px;
+  }
+
+  .dashboard-container {
+    margin-top: 40px;
+  }
+
+  .dashboard-title {
+    font-size: 28px;
+  }
+
+  .dashboard-card {
+    margin-top: 40px;
+  }
+
+  .driving-schools-container {
+    margin-top: 40px;
+  }
+
+  .driving-schools-list {
+    margin-top: 10px;
+  }
+
+  .school-card {
+    margin-bottom: 10px;
+  }
+
+  .learn-questions-title {
+    font-size: 24px;
+  }
+
+  .login-container {
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .practice-exam-container {
+    padding: 10px;
+    margin-top: 40px;
+  }
+
+  .practice-exam-prev-btn,
+  .practice-exam-next-btn {
+    width: 60px;
+    font-size: 16px;
+  }
+
+  .practice-exam-correct-btn,
+  .practice-exam-wrong-btn {
+    width: 60px;
+    font-size: 16px;
+  }
+
+  .signup-page {
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .symbol-book {
+    padding: 10px;
+  }
+
+  .symbol-book-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .symbol-book-description {
+    font-size: 20px;
+  }
+
+  .timer-exam-container {
+    padding: 10px;
+    margin-top: 40px;
+  }
+
+  .timer-exam-result-container {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .trial-rules-container {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .trial-rules-flex {
+    flex-direction: column;
+  }
+
+  .trial-rules-car-section,
+  .trial-rules-bike-section {
+    width: 100%;
+  }
+
+  .trial-rules-bike-img {
+    width: 100%;
+  }
+}
